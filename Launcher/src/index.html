@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ByAzen Launcher</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Title Bar -->
+    <div class="titlebar">
+        <div class="titlebar-left">
+            <div class="logo-small">
+                <div class="logo-b"></div>
+                <span class="logo-text">ByAzen</span>
+            </div>
+        </div>
+        <div class="titlebar-right">
+            <button class="titlebar-btn" id="btn-minimize" title="Свернуть">
+                <svg width="12" height="12" viewBox="0 0 12 12">
+                    <line x1="2" y1="6" x2="10" y2="6" stroke="currentColor" stroke-width="1.5"/>
+                </svg>
+            </button>
+            <button class="titlebar-btn" id="btn-maximize" title="Развернуть">
+                <svg width="12" height="12" viewBox="0 0 12 12">
+                    <rect x="2" y="2" width="8" height="8" stroke="currentColor" stroke-width="1.5" fill="none"/>
+                </svg>
+            </button>
+            <button class="titlebar-btn close-btn" id="btn-close" title="Закрыть">
+                <svg width="12" height="12" viewBox="0 0 12 12">
+                    <line x1="2" y1="2" x2="10" y2="10" stroke="currentColor" stroke-width="1.5"/>
+                    <line x1="10" y1="2" x2="2" y2="10" stroke="currentColor" stroke-width="1.5"/>
+                </svg>
+            </button>
+        </div>
+    </div>
+
+    <!-- Main Content -->
+    <div class="main-content">
+        <!-- Sidebar -->
+        <div class="sidebar">
+            <div class="sidebar-logo">
+                <div class="big-logo">
+                    <div class="logo-letter">B</div>
+                </div>
+                <h1 class="sidebar-title">ByAzen</h1>
+                <p class="sidebar-version">v1.0.0</p>
+            </div>
+
+            <nav class="sidebar-nav">
+                <button class="nav-item active" data-tab="home">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/>
+                        <polyline points="9,22 9,12 15,12 15,22"/>
+                    </svg>
+                    <span>Главная</span>
+                </button>
+                <button class="nav-item" data-tab="clients">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <rect x="2" y="3" width="20" height="14" rx="2" ry="2"/>
+                        <line x1="8" y1="21" x2="16" y2="21"/>
+                        <line x1="12" y1="17" x2="12" y2="21"/>
+                    </svg>
+                    <span>Клиенты</span>
+                </button>
+                <button class="nav-item" data-tab="settings">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <circle cx="12" cy="12" r="3"/>
+                        <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06A1.65 1.65 0 0 0 4.68 15a1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06A1.65 1.65 0 0 0 9 4.6a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06A1.65 1.65 0 0 0 19.4 9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"/>
+                    </svg>
+                    <span>Настройки</span>
+                </button>
+            </nav>
+
+            <div class="sidebar-footer">
+                <div class="system-info" id="system-info">
+                    <p>Загрузка...</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Content Area -->
+        <div class="content-area">
+            <!-- Home Tab -->
+            <div class="tab-content active" id="tab-home">
+                <div class="hero-section">
+                    <h2 class="hero-title">ByAzen Client</h2>
+                    <p class="hero-subtitle">Универсальный чит-клиент для Minecraft 1.21.11</p>
+                    <p class="hero-desc">24 клиента в одном • GUI от Kimiko • Чёрно-белый стиль</p>
+                </div>
+
+                <div class="launch-section">
+                    <div class="launch-card">
+                        <div class="launch-info">
+                            <h3>Minecraft 1.21.11</h3>
+                            <p>Fabric + ByAzen Mod</p>
+                            <div class="status-indicator" id="status">
+                                <div class="status-dot ready"></div>
+                                <span>Готов к запуску</span>
+                            </div>
+                        </div>
+                        <button class="launch-btn" id="btn-launch">
+                            <span class="launch-btn-text">ИГРАТЬ</span>
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                                <polygon points="5,3 19,12 5,21"/>
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="features-grid">
+                    <div class="feature-card">
+                        <div class="feature-icon">⚡</div>
+                        <h4>24 Клиента</h4>
+                        <p>Kimiko, AstralisGuard, Cometa, Energy и другие</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">🎨</div>
+                        <h4>ClickGUI</h4>
+                        <p>Интерфейс от Kimiko • Right Shift</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">🔲</div>
+                        <h4>B&W Стиль</h4>
+                        <p>Элегантный чёрно-белый дизайн</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">🛡️</div>
+                        <h4>Модули</h4>
+                        <p>30+ модулей для PvP и визуалов</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Clients Tab -->
+            <div class="tab-content" id="tab-clients">
+                <h2 class="section-title">Доступные клиенты</h2>
+                <p class="section-desc">Переключайся между 24 клиентами прямо в игре через GUI</p>
+                <div class="clients-grid" id="clients-grid">
+                    <!-- Заполняется через JS -->
+                </div>
+            </div>
+
+            <!-- Settings Tab -->
+            <div class="tab-content" id="tab-settings">
+                <h2 class="section-title">Настройки</h2>
+                <div class="settings-list">
+                    <div class="setting-item">
+                        <div class="setting-info">
+                            <h4>Путь к Minecraft</h4>
+                            <p>Директория .minecraft</p>
+                        </div>
+                        <input type="text" class="setting-input" id="mc-path" placeholder="Автоопределение" readonly>
+                    </div>
+                    <div class="setting-item">
+                        <div class="setting-info">
+                            <h4>Java</h4>
+                            <p>Установленная версия Java</p>
+                        </div>
+                        <span class="setting-value" id="java-version">Проверка...</span>
+                    </div>
+                    <div class="setting-item">
+                        <div class="setting-info">
+                            <h4>Выделение RAM</h4>
+                            <p>Память для Minecraft</p>
+                        </div>
+                        <select class="setting-select" id="ram-select">
+                            <option value="2">2 GB</option>
+                            <option value="4" selected>4 GB</option>
+                            <option value="6">6 GB</option>
+                            <option value="8">8 GB</option>
+                        </select>
+                    </div>
+                    <div class="setting-item">
+                        <div class="setting-info">
+                            <h4>Дефолтный клиент</h4>
+                            <p>Выбранный клиент при входе в игру</p>
+                        </div>
+                        <select class="setting-select" id="default-client">
+                            <option value="Kimiko" selected>Kimiko</option>
+                            <option value="AstralisGuard">AstralisGuard</option>
+                            <option value="Energy">Energy</option>
+                            <option value="Pulse">Pulse</option>
+                        </select>
+                    </div>
+                    <div class="setting-item">
+                        <div class="setting-info">
+                            <h4>Разрешение</h4>
+                            <p>Размер окна Minecraft</p>
+                        </div>
+                        <div class="resolution-inputs">
+                            <input type="number" class="setting-input small" value="1920" id="res-width">
+                            <span class="separator">×</span>
+                            <input type="number" class="setting-input small" value="1080" id="res-height">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Log Bar -->
+    <div class="log-bar" id="log-bar">
+        <span class="log-text" id="log-text">ByAzen Launcher готов к работе</span>
+    </div>
+
+    <script src="renderer.js"></script>
+</body>
+</html>

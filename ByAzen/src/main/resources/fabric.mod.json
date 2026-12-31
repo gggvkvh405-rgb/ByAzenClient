@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "byazen",
+  "version": "${version}",
+  "name": "ByAzen Client",
+  "description": "ByAzen - универсальный чит-клиент для Minecraft 1.21.11 с GUI от Kimiko и переключением между 24 клиентами",
+  "authors": ["ByAzen Team"],
+  "contact": {},
+  "license": "All-Rights-Reserved",
+  "icon": "assets/byazen/textures/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.byazen.client.ByAzenClient"],
+    "main": ["com.byazen.client.ByAzenClient"]
+  },
+  "mixins": ["byazen.mixins.json"],
+  "accessWidener": "byazen.accesswidener",
+  "depends": {
+    "fabricloader": ">=0.19.3",
+    "minecraft": "1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
